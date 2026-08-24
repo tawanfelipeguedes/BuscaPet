@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Cadastrar pet - BuscaPet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="container cabecalho-conteudo">
+        <a class="logo" href="index.html"
+          ><span class="logo-icone">🐾</span
+          ><span>Busca<strong>Pet</strong></span></a
+        >
+        <nav class="menu">
+          <a href="index.html">Início</a
+          ><a href="pets-perdidos.html">Pets perdidos</a
+          ><a class="ativo" href="cadastro-pet.html">Cadastrar pet</a>
+        </nav>
+        <div class="acoes-menu">
+          <a class="link" href="login.html">Entrar</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="cabecalho-pagina">
+        <div class="container">
+          <h1>Cadastre seu pet</h1>
+          <p>Quanto mais detalhes, mais fácil será identificá-lo.</p>
+        </div>
+      </section>
+      <section class="area-formulario">
+        <div class="container">
+          <form class="formulario-card" action="#">
+            <h2>Informações do animal</h2>
+            <p class="texto-apoio">
+              Este cadastro poderá ser usado no perfil e no QR Code.
+            </p>
+            <div class="grade-formulario">
+              <div class="campo campo-completo">
+                <label for="foto">Foto do pet</label
+                ><input id="foto" type="file" accept="image/*" /><span
+                  class="ajuda"
+                  >Escolha uma foto clara, mostrando bem o animal.</span
+                >
+              </div>
+              <div class="campo">
+                <label for="nome">Nome do pet</label
+                ><input
+                  id="nome"
+                  type="text"
+                  placeholder="Ex.: Thor"
+                  required
+                />
+              </div>
+              <div class="campo">
+                <label for="especie">Espécie</label
+                ><select id="especie" required>
+                  <option value="">Selecione</option>
+                  <option>Cachorro</option>
+                  <option>Gato</option>
+                  <option>Outro</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="raca">Raça</label
+                ><input
+                  id="raca"
+                  type="text"
+                  placeholder="Ex.: Sem raça definida"
+                />
+              </div>
+              <div class="campo">
+                <label for="idade">Idade aproximada</label
+                ><input id="idade" type="text" placeholder="Ex.: 3 anos" />
+              </div>
+              <div class="campo">
+                <label for="sexo">Sexo</label
+                ><select id="sexo">
+                  <option value="">Selecione</option>
+                  <option>Macho</option>
+                  <option>Fêmea</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="cor">Cor predominante</label
+                ><input id="cor" type="text" placeholder="Ex.: Caramelo" />
+              </div>
+              <div class="campo campo-completo">
+                <label for="caracteristicas">Características físicas</label
+                ><textarea
+                  id="caracteristicas"
+                  placeholder="Manchas, tamanho, tipo de pelo, cicatrizes..."
+                ></textarea>
+              </div>
+              <div class="campo campo-completo">
+                <label for="medicamentos"
+                  >Medicamentos ou cuidados especiais</label
+                ><textarea
+                  id="medicamentos"
+                  placeholder="Informe apenas se necessário."
+                ></textarea>
+              </div>
+            </div>
+            <div class="formulario-acoes">
+              <a class="botao botao-secundario" href="index.html">Cancelar</a
+              ><button class="botao" type="submit">Cadastrar pet</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="rodape">
+      <div class="copyright">© 2026 BuscaPet - Projeto acadêmico.</div>
+    </footer>
+  </body>
+</html>

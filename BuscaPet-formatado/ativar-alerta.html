@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Ativar alerta - BuscaPet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="container cabecalho-conteudo">
+        <a class="logo" href="index.html"
+          ><span class="logo-icone">🐾</span
+          ><span>Busca<strong>Pet</strong></span></a
+        >
+        <nav class="menu">
+          <a href="index.html">Início</a
+          ><a href="pets-perdidos.html">Pets perdidos</a
+          ><a href="cadastro-pet.html">Cadastrar pet</a>
+        </nav>
+        <div class="acoes-menu">
+          <a class="link" href="login.html">Entrar</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="cabecalho-pagina">
+        <div class="container">
+          <h1>Ativar alerta de desaparecimento</h1>
+          <p>
+            Informe os detalhes para que a comunidade possa ajudar na busca.
+          </p>
+        </div>
+      </section>
+      <section class="area-formulario">
+        <div class="container">
+          <form class="formulario-card" action="#">
+            <div class="aviso">
+              <strong>Antes de continuar:</strong> confirme se procurou nos
+              arredores e mantenha seu telefone disponível para contato.
+            </div>
+            <h2>Dados do desaparecimento</h2>
+            <p class="texto-apoio">
+              As informações serão exibidas na listagem pública.
+            </p>
+            <div class="grade-formulario">
+              <div class="campo campo-completo">
+                <label for="pet">Selecione o pet cadastrado</label
+                ><select id="pet" required>
+                  <option value="">Escolha um pet</option>
+                  <option>Thor - Cachorro</option>
+                  <option>Luna - Gato</option></select
+                ><span class="ajuda"
+                  >Não encontrou?
+                  <a class="link" href="cadastro-pet.html"
+                    >Cadastre um pet primeiro.</a
+                  ></span
+                >
+              </div>
+              <div class="campo">
+                <label for="data">Data em que foi visto</label
+                ><input id="data" type="date" required />
+              </div>
+              <div class="campo">
+                <label for="hora">Horário aproximado</label
+                ><input id="hora" type="time" />
+              </div>
+              <div class="campo">
+                <label for="bairro">Bairro</label
+                ><input
+                  id="bairro"
+                  type="text"
+                  placeholder="Ex.: Jardim Paraná"
+                  required
+                />
+              </div>
+              <div class="campo">
+                <label for="referencia">Ponto de referência</label
+                ><input
+                  id="referencia"
+                  type="text"
+                  placeholder="Ex.: Próximo à praça"
+                />
+              </div>
+              <div class="campo campo-completo">
+                <label for="local">Endereço ou local</label
+                ><input
+                  id="local"
+                  type="text"
+                  placeholder="Rua, número ou descrição do lugar"
+                  required
+                />
+              </div>
+              <div class="campo campo-completo">
+                <label for="detalhes">Detalhes que podem ajudar</label
+                ><textarea
+                  id="detalhes"
+                  placeholder="Como o pet estava, direção em que foi visto, coleira..."
+                ></textarea>
+              </div>
+              <div class="campo campo-completo">
+                <label for="contato">Telefone para contato no alerta</label
+                ><input
+                  id="contato"
+                  type="tel"
+                  placeholder="(43) 99999-9999"
+                  required
+                />
+              </div>
+            </div>
+            <div class="formulario-acoes">
+              <a class="botao botao-secundario" href="index.html">Cancelar</a
+              ><button class="botao botao-alerta" type="submit">
+                ⚠ Ativar alerta
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="rodape">
+      <div class="copyright">© 2026 BuscaPet - Projeto acadêmico.</div>
+    </footer>
+  </body>
+</html>

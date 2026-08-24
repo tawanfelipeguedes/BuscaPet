@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Cadastro de usuário - BuscaPet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="container cabecalho-conteudo">
+        <a class="logo" href="index.html"
+          ><span class="logo-icone">🐾</span
+          ><span>Busca<strong>Pet</strong></span></a
+        >
+        <nav class="menu">
+          <a href="index.html">Início</a
+          ><a href="pets-perdidos.html">Pets perdidos</a
+          ><a href="cadastro-pet.html">Cadastrar pet</a>
+        </nav>
+        <div class="acoes-menu">
+          <a class="link" href="login.html">Já tenho conta</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="cabecalho-pagina">
+        <div class="container">
+          <h1>Crie sua conta</h1>
+          <p>Faça parte da rede de proteção aos animais de Ivaiporã.</p>
+        </div>
+      </section>
+      <section class="area-formulario">
+        <div class="container">
+          <form class="formulario-card" action="#">
+            <h2>Dados pessoais</h2>
+            <p class="texto-apoio">
+              Os campos marcados são importantes para contato.
+            </p>
+            <div class="grade-formulario">
+              <div class="campo campo-completo">
+                <label for="nome">Nome completo</label
+                ><input id="nome" type="text" placeholder="Seu nome" required />
+              </div>
+              <div class="campo">
+                <label for="email">E-mail</label
+                ><input
+                  id="email"
+                  type="email"
+                  placeholder="seuemail@exemplo.com"
+                  required
+                />
+              </div>
+              <div class="campo">
+                <label for="telefone">Telefone / WhatsApp</label
+                ><input
+                  id="telefone"
+                  type="tel"
+                  placeholder="(43) 99999-9999"
+                  required
+                />
+              </div>
+              <div class="campo">
+                <label for="cidade">Cidade</label
+                ><input id="cidade" type="text" value="Ivaiporã" required />
+              </div>
+              <div class="campo">
+                <label for="bairro">Bairro</label
+                ><input id="bairro" type="text" placeholder="Seu bairro" />
+              </div>
+              <div class="campo">
+                <label for="senha">Senha</label
+                ><input
+                  id="senha"
+                  type="password"
+                  placeholder="Crie uma senha"
+                  required
+                />
+              </div>
+              <div class="campo">
+                <label for="confirmar">Confirmar senha</label
+                ><input
+                  id="confirmar"
+                  type="password"
+                  placeholder="Repita a senha"
+                  required
+                />
+              </div>
+            </div>
+            <div class="formulario-acoes">
+              <a class="botao botao-secundario" href="index.html">Cancelar</a
+              ><button class="botao" type="submit">Criar conta</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="rodape">
+      <div class="copyright">© 2026 BuscaPet - Projeto acadêmico.</div>
+    </footer>
+  </body>
+</html>

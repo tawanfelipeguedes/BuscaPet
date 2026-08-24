@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Entrar - BuscaPet</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="container cabecalho-conteudo">
+        <a class="logo" href="index.html"
+          ><span class="logo-icone">🐾</span
+          ><span>Busca<strong>Pet</strong></span></a
+        >
+        <nav class="menu">
+          <a href="index.html">Início</a
+          ><a href="pets-perdidos.html">Pets perdidos</a
+          ><a href="cadastro-pet.html">Cadastrar pet</a>
+        </nav>
+        <div class="acoes-menu">
+          <a class="botao" href="cadastro-usuario.html">Cadastre-se</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="cabecalho-pagina">
+        <div class="container">
+          <h1>Bem-vindo de volta!</h1>
+          <p>Entre para acessar seus pets e alertas.</p>
+        </div>
+      </section>
+      <section class="area-formulario">
+        <div class="container">
+          <form class="formulario-card pequeno" action="#">
+            <h2>Entrar na conta</h2>
+            <p class="texto-apoio">Preencha seus dados abaixo.</p>
+            <div class="grade-formulario">
+              <div class="campo campo-completo">
+                <label for="email">E-mail</label
+                ><input
+                  id="email"
+                  type="email"
+                  placeholder="seuemail@exemplo.com"
+                  required
+                />
+              </div>
+              <div class="campo campo-completo">
+                <label for="senha">Senha</label
+                ><input
+                  id="senha"
+                  type="password"
+                  placeholder="Digite sua senha"
+                  required
+                />
+              </div>
+            </div>
+            <div class="formulario-acoes">
+              <button class="botao largura-total" type="submit">Entrar</button>
+            </div>
+            <hr class="separador" />
+            <p class="centralizado">
+              Ainda não tem conta?
+              <a class="link" href="cadastro-usuario.html">Cadastre-se</a>
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="rodape">
+      <div class="copyright">© 2026 BuscaPet - Projeto acadêmico.</div>
+    </footer>
+  </body>
+</html>
